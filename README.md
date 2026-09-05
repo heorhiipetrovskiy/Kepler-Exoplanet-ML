@@ -1,4 +1,4 @@
-M# 🪐 Kepler Exoplanet Habitability Analysis
+M# Kepler Exoplanet Habitability Analysis
 
 ## 📌 Overview
 This project leverages Machine Learning (Random Forest) to analyze data from the **NASA Kepler Space Telescope**. The primary goal is to distinguish real planetary candidates from astrophysical false positives (such as eclipsing binaries) and identify potentially habitable Earth-sized worlds.
